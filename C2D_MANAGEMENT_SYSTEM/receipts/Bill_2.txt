@@ -1,0 +1,26 @@
+              C2D HOSPITAL
+          Patient Bill / Receipt
+--------------------------------------------
+Bill No     : 2
+Bill Date   : 04-12-2026
+--------------------------------------------
+Patient     : Prince Verma (ID 1)
+Age/Gender  : 20 / Male
+Phone       : 7000967326
+Doctor      : Dr. Amit Sharma
+Department  : Cardiologist
+Appointment : #2, 05-12-2026 10:00 AM
+--------------------------------------------
+Consultation Fee            Rs.     800.00
+Medicine Charges            Rs.       0.00
+Lab / Test Charges          Rs.       0.00
+Other Charges               Rs.       0.00
+--------------------------------------------
+Subtotal                    Rs.     800.00
+Discount                    - Rs.     0.00
+--------------------------------------------
+TOTAL                       Rs.     800.00
+--------------------------------------------
+Payment     : Paid (Cash)
+
+        Thank you! Get well soon.
